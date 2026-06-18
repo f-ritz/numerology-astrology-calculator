@@ -1,0 +1,122 @@
+{
+  "systemName": "GG33 Style Chinese Zodiac Dataset",
+  "version": "1.0",
+
+  "zodiacOrder": [
+    "Rat",
+    "Ox",
+    "Tiger",
+    "Rabbit",
+    "Dragon",
+    "Snake",
+    "Horse",
+    "Goat",
+    "Monkey",
+    "Rooster",
+    "Dog",
+    "Pig"
+  ],
+
+  "trines": {
+    "trine1": {
+      "name": "Strategists",
+      "animals": ["Rat", "Dragon", "Monkey"],
+      "sharedTraits": ["intelligence", "adaptability", "ambition", "opportunity recognition"]
+    },
+
+    "trine2": {
+      "name": "Builders",
+      "animals": ["Ox", "Snake", "Rooster"],
+      "sharedTraits": ["discipline", "precision", "strategy", "structure"]
+    },
+
+    "trine3": {
+      "name": "Warriors",
+      "animals": ["Tiger", "Horse", "Dog"],
+      "sharedTraits": ["freedom", "courage", "loyalty", "independence"]
+    },
+
+    "trine4": {
+      "name": "Creators",
+      "animals": ["Rabbit", "Goat", "Pig"],
+      "sharedTraits": ["creativity", "sensitivity", "compassion", "imagination"]
+    }
+  },
+
+  "opposites": {
+    "Rat": "Horse",
+    "Horse": "Rat",
+    "Ox": "Goat",
+    "Goat": "Ox",
+    "Tiger": "Monkey",
+    "Monkey": "Tiger",
+    "Rabbit": "Rooster",
+    "Rooster": "Rabbit",
+    "Dragon": "Dog",
+    "Dog": "Dragon",
+    "Snake": "Pig",
+    "Pig": "Snake"
+  },
+
+  "animals": {
+    "Rat": {
+      "archetype": "Strategist",
+      "keywords": ["intelligence", "resourcefulness", "adaptability", "survival"]
+    },
+
+    "Ox": {
+      "archetype": "Builder",
+      "keywords": ["discipline", "consistency", "work ethic", "endurance"]
+    },
+
+    "Tiger": {
+      "archetype": "Warrior",
+      "keywords": ["courage", "leadership", "risk", "independence"]
+    },
+
+    "Rabbit": {
+      "archetype": "Diplomat",
+      "keywords": ["peace", "grace", "empathy", "cooperation"]
+    },
+
+    "Dragon": {
+      "archetype": "Visionary",
+      "keywords": ["power", "influence", "ambition", "leadership"]
+    },
+
+    "Snake": {
+      "archetype": "Mystic",
+      "keywords": ["wisdom", "strategy", "intuition", "observation"]
+    },
+
+    "Horse": {
+      "archetype": "Explorer",
+      "keywords": ["freedom", "movement", "energy", "independence"]
+    },
+
+    "Goat": {
+      "archetype": "Artist",
+      "keywords": ["creativity", "beauty", "sensitivity", "compassion"]
+    },
+
+    "Monkey": {
+      "archetype": "Inventor",
+      "keywords": ["cleverness", "innovation", "adaptability", "curiosity"]
+    },
+
+    "Rooster": {
+      "archetype": "Perfectionist",
+      "keywords": ["precision", "confidence", "organization", "presentation"]
+    },
+
+    "Dog": {
+      "archetype": "Guardian",
+      "keywords": ["loyalty", "justice", "protection", "honesty"]
+    },
+
+    "Pig": {
+      "archetype": "Benefactor",
+      "keywords": ["generosity", "kindness", "abundance", "optimism"]
+    }
+  }
+}

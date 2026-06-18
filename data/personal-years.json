@@ -1,0 +1,55 @@
+{
+  "1": {
+    "theme": "New Beginnings",
+    "focus": ["leadership", "starting projects", "personal initiative", "career advancement"],
+    "avoid": ["hesitation", "dependency", "fear of change"]
+  },
+
+  "2": {
+    "theme": "Partnerships and Patience",
+    "focus": ["relationships", "cooperation", "emotional awareness", "diplomacy"],
+    "avoid": ["conflict", "oversensitivity", "impatience"]
+  },
+
+  "3": {
+    "theme": "Creativity and Expression",
+    "focus": ["communication", "learning", "social activity", "creative projects"],
+    "avoid": ["scattered energy", "procrastination"]
+  },
+
+  "4": {
+    "theme": "Foundation Building",
+    "focus": ["discipline", "long-term planning", "organization", "skill development"],
+    "avoid": ["shortcuts", "carelessness"]
+  },
+
+  "5": {
+    "theme": "Change and Freedom",
+    "focus": ["adaptation", "travel", "new experiences", "opportunities"],
+    "avoid": ["recklessness", "impulsiveness"]
+  },
+
+  "6": {
+    "theme": "Responsibility and Family",
+    "focus": ["relationships", "home life", "service", "community"],
+    "avoid": ["overgiving", "controlling behavior"]
+  },
+
+  "7": {
+    "theme": "Reflection and Growth",
+    "focus": ["learning", "spiritual growth", "research", "self-discovery"],
+    "avoid": ["isolation", "over-analysis"]
+  },
+
+  "8": {
+    "theme": "Achievement and Success",
+    "focus": ["career", "finances", "leadership", "results"],
+    "avoid": ["greed", "work-life imbalance"]
+  },
+
+  "9": {
+    "theme": "Completion and Release",
+    "focus": ["closure", "forgiveness", "service", "reflection"],
+    "avoid": ["holding onto the past", "unfinished business"]
+  }
+}

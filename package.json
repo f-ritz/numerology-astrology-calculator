@@ -1,0 +1,15 @@
+{
+  "name": "astro-report",
+  "version": "1.0.0",
+  "description": "Chinese Astrology PDF Report Generator",
+  "main": "src/reportEngine.js",
+  "scripts": {
+    "start": "node src/reportEngine.js"
+  },
+  "dependencies": {
+    "pdfkit": "^0.15.2"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

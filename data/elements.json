@@ -1,0 +1,17 @@
+{
+  "Wood": {
+    "traits": ["Growth", "Creativity", "Vision"]
+  },
+  "Fire": {
+    "traits": ["Passion", "Leadership", "Action"]
+  },
+  "Earth": {
+    "traits": ["Stability", "Responsibility", "Practicality"]
+  },
+  "Metal": {
+    "traits": ["Discipline", "Strength", "Determination"]
+  },
+  "Water": {
+    "traits": ["Wisdom", "Flexibility", "Intuition"]
+  }
+}

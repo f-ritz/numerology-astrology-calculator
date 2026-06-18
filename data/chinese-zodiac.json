@@ -1,0 +1,121 @@
+{
+  "Rat": {
+    "yinYang": "Yang",
+    "season": "Winter",
+    "traits": ["intelligent", "resourceful", "adaptable", "observant", "quick-thinking"],
+    "strengths": ["problem solving", "planning", "communication", "financial awareness", "networking"],
+    "challenges": ["worry", "overthinking", "restlessness", "opportunism"],
+    "careerThemes": ["business", "finance", "sales", "consulting", "entrepreneurship"],
+    "relationshipNeeds": ["mental stimulation", "trust", "communication"]
+  },
+
+  "Ox": {
+    "yinYang": "Yin",
+    "season": "Winter",
+    "traits": ["dependable", "patient", "persistent", "disciplined", "practical"],
+    "strengths": ["consistency", "endurance", "loyalty", "responsibility"],
+    "challenges": ["stubbornness", "rigidity", "resistance to change"],
+    "careerThemes": ["engineering", "management", "agriculture", "operations", "construction"],
+    "relationshipNeeds": ["stability", "honesty", "commitment"]
+  },
+
+  "Tiger": {
+    "yinYang": "Yang",
+    "season": "Spring",
+    "traits": ["bold", "competitive", "courageous", "independent", "charismatic"],
+    "strengths": ["leadership", "initiative", "confidence"],
+    "challenges": ["impulsiveness", "impatience", "risk-taking"],
+    "careerThemes": ["leadership", "military", "entrepreneurship", "politics", "sports"],
+    "relationshipNeeds": ["respect", "freedom", "excitement"]
+  },
+
+  "Rabbit": {
+    "yinYang": "Yin",
+    "season": "Spring",
+    "traits": ["gentle", "diplomatic", "kind", "refined", "sensitive"],
+    "strengths": ["empathy", "cooperation", "tact"],
+    "challenges": ["avoidance", "indecisiveness", "oversensitivity"],
+    "careerThemes": ["counseling", "design", "teaching", "hospitality"],
+    "relationshipNeeds": ["peace", "security", "emotional support"]
+  },
+
+  "Dragon": {
+    "yinYang": "Yang",
+    "season": "Spring",
+    "traits": ["ambitious", "dynamic", "visionary", "confident", "magnetic"],
+    "strengths": ["leadership", "innovation", "determination"],
+    "challenges": ["arrogance", "impatience", "high expectations"],
+    "careerThemes": ["executive leadership", "entrepreneurship", "innovation", "public influence"],
+    "relationshipNeeds": ["admiration", "loyalty", "shared goals"]
+  },
+
+  "Snake": {
+    "yinYang": "Yin",
+    "season": "Summer",
+    "traits": ["wise", "strategic", "intuitive", "analytical", "private"],
+    "strengths": ["research", "judgment", "observation"],
+    "challenges": ["suspicion", "secrecy", "over-analysis"],
+    "careerThemes": ["research", "psychology", "law", "investigation"],
+    "relationshipNeeds": ["trust", "depth", "loyalty"]
+  },
+
+  "Horse": {
+    "yinYang": "Yang",
+    "season": "Summer",
+    "traits": ["energetic", "independent", "adventurous", "social", "enthusiastic"],
+    "strengths": ["adaptability", "motivation", "communication"],
+    "challenges": ["impatience", "inconsistency", "restlessness"],
+    "careerThemes": ["sales", "travel", "marketing", "entrepreneurship"],
+    "relationshipNeeds": ["freedom", "trust", "variety"]
+  },
+
+  "Goat": {
+    "yinYang": "Yin",
+    "season": "Summer",
+    "traits": ["creative", "compassionate", "artistic", "gentle", "supportive"],
+    "strengths": ["imagination", "empathy", "cooperation"],
+    "challenges": ["self-doubt", "dependency", "worry"],
+    "careerThemes": ["arts", "design", "caregiving", "education"],
+    "relationshipNeeds": ["affection", "support", "security"]
+  },
+
+  "Monkey": {
+    "yinYang": "Yang",
+    "season": "Autumn",
+    "traits": ["clever", "inventive", "curious", "adaptable", "playful"],
+    "strengths": ["innovation", "problem solving", "learning"],
+    "challenges": ["mischief", "impatience", "inconsistency"],
+    "careerThemes": ["technology", "engineering", "marketing", "entrepreneurship"],
+    "relationshipNeeds": ["stimulation", "humor", "adventure"]
+  },
+
+  "Rooster": {
+    "yinYang": "Yin",
+    "season": "Autumn",
+    "traits": ["organized", "precise", "confident", "observant", "hardworking"],
+    "strengths": ["attention to detail", "discipline", "efficiency"],
+    "challenges": ["perfectionism", "criticism", "rigidity"],
+    "careerThemes": ["accounting", "management", "quality assurance", "administration"],
+    "relationshipNeeds": ["honesty", "reliability", "respect"]
+  },
+
+  "Dog": {
+    "yinYang": "Yang",
+    "season": "Autumn",
+    "traits": ["loyal", "honest", "protective", "responsible", "fair-minded"],
+    "strengths": ["integrity", "devotion", "justice"],
+    "challenges": ["skepticism", "worry", "stubbornness"],
+    "careerThemes": ["law", "public service", "security", "healthcare"],
+    "relationshipNeeds": ["trust", "honesty", "loyalty"]
+  },
+
+  "Pig": {
+    "yinYang": "Yin",
+    "season": "Winter",
+    "traits": ["generous", "sincere", "kind", "optimistic", "patient"],
+    "strengths": ["compassion", "tolerance", "reliability"],
+    "challenges": ["naivety", "overtrusting", "indulgence"],
+    "careerThemes": ["hospitality", "charity", "healthcare", "community work"],
+    "relationshipNeeds": ["warmth", "security", "trust"]
+  }
+}

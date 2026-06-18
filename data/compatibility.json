@@ -1,0 +1,73 @@
+{
+  "Rat": {
+    "best": ["Dragon", "Monkey"],
+    "good": ["Ox", "Pig"],
+    "challenging": ["Horse"]
+  },
+
+  "Ox": {
+    "best": ["Snake", "Rooster"],
+    "good": ["Rat", "Pig"],
+    "challenging": ["Goat"]
+  },
+
+  "Tiger": {
+    "best": ["Horse", "Dog"],
+    "good": ["Pig", "Dragon"],
+    "challenging": ["Monkey"]
+  },
+
+  "Rabbit": {
+    "best": ["Goat", "Pig"],
+    "good": ["Dog", "Monkey"],
+    "challenging": ["Rooster"]
+  },
+
+  "Dragon": {
+    "best": ["Rat", "Monkey"],
+    "good": ["Tiger", "Snake"],
+    "challenging": ["Dog"]
+  },
+
+  "Snake": {
+    "best": ["Ox", "Rooster"],
+    "good": ["Dragon", "Monkey"],
+    "challenging": ["Pig"]
+  },
+
+  "Horse": {
+    "best": ["Tiger", "Goat"],
+    "good": ["Dog", "Rabbit"],
+    "challenging": ["Rat"]
+  },
+
+  "Goat": {
+    "best": ["Rabbit", "Horse"],
+    "good": ["Pig", "Monkey"],
+    "challenging": ["Ox"]
+  },
+
+  "Monkey": {
+    "best": ["Rat", "Dragon"],
+    "good": ["Snake", "Rabbit"],
+    "challenging": ["Tiger"]
+  },
+
+  "Rooster": {
+    "best": ["Ox", "Snake"],
+    "good": ["Dragon", "Dog"],
+    "challenging": ["Rabbit"]
+  },
+
+  "Dog": {
+    "best": ["Tiger", "Rabbit"],
+    "good": ["Horse", "Rooster"],
+    "challenging": ["Dragon"]
+  },
+
+  "Pig": {
+    "best": ["Rabbit", "Goat"],
+    "good": ["Rat", "Ox"],
+    "challenging": ["Snake"]
+  }
+}
