@@ -1,18 +1,17 @@
 const fs = require("fs");
 const PDFDocument = require("pdfkit");
 
-const animalsData = require("../data/animals.json");
-
+const animalsData = require("../data/chinese-zodiac.json");
 const personalYears = require("../data/personal-years.json");
-
 const compatibility = require("../data/compatibility.json");
-
 const animals = ["Rat", "Ox", "Tiger", "Rabbit", "Dragon", "Snake", "Horse", "Goat", "Monkey", "Rooster", "Dog", "Pig"];
 
-function getAnimal(year) {
+//
+function getChineseAnimal(year) {
   return animals[(year - 4) % 12];
 }
 
+//
 function reduce(num) {
   while (num > 9) {
     num = String(num)
@@ -23,6 +22,7 @@ function reduce(num) {
   return num;
 }
 
+//
 function getPersonalYear(day, month) {
   const currentYear = new Date().getFullYear();
 
@@ -30,7 +30,7 @@ function getPersonalYear(day, month) {
 }
 
 function buildReport(day, month, year) {
-  const animal = getAnimal(year);
+  const animal = getChineseAnimal(year);
 
   const personalYear = getPersonalYear(day, month);
 
@@ -58,7 +58,7 @@ function generatePDF(report) {
 
   doc.pipe(fs.createWriteStream(fileName));
 
-  doc.fontSize(22).text("Chinese Astrology Report", {
+  doc.fontSize(15).text("Chinese Astrology Report", {
     align: "center",
   });
 
@@ -70,7 +70,7 @@ function generatePDF(report) {
 
   doc.moveDown();
 
-  doc.fontSize(18).text("Personality");
+  doc.fontSize(11).text("Personality");
 
   report.animalInfo.traits.forEach((trait) => {
     doc.text(`• ${trait}`);
@@ -78,7 +78,7 @@ function generatePDF(report) {
 
   doc.moveDown();
 
-  doc.fontSize(18).text("Strengths");
+  doc.fontSize(11).text("Strengths");
 
   report.animalInfo.strengths.forEach((item) => {
     doc.text(`• ${item}`);
@@ -86,7 +86,7 @@ function generatePDF(report) {
 
   doc.moveDown();
 
-  doc.fontSize(18).text("Challenges");
+  doc.fontSize(11).text("Challenges");
 
   report.animalInfo.challenges.forEach((item) => {
     doc.text(`• ${item}`);
@@ -94,7 +94,7 @@ function generatePDF(report) {
 
   doc.moveDown();
 
-  doc.fontSize(18).text("Personal Year");
+  doc.fontSize(11).text("Personal Year");
 
   doc.text(`Year ${report.personalYear}`);
 
@@ -118,7 +118,7 @@ function generatePDF(report) {
 
   doc.moveDown();
 
-  doc.fontSize(18).text("Compatibility");
+  doc.fontSize(11).text("Compatibility");
 
   doc.text(`Best Matches: ${report.compatibility.best.join(", ")}`);
 
