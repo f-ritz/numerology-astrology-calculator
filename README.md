@@ -162,3 +162,15 @@ npm install pdfkit --save
 ```
 
 ```
+
+## This is description of attributes of zodiacs in compatibility.json.
+
+Great aspects - are "Trines"
+Good aspects - are "Secret Friends"
+Bad aspects - are for "Six harms"
+Enemy aspects - are for "Oppositions"
+Super enemy aspects - are "Punishments"
+Self-punishment signs are marked with 'yes/no' toggle.
+
+<!-- Why Ram is Goat? -->
+<!-- "Best" is Trine. "Challending" - is Oppositions. -->

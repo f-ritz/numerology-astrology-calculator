@@ -2,72 +2,168 @@
   "Rat": {
     "best": ["Dragon", "Monkey"],
     "good": ["Ox", "Pig"],
-    "challenging": ["Horse"]
+    "challenging": ["Horse"],
+
+    "Trine": ["Dragon", "Monkey"],
+    "Trine element": ["Water"],
+    "Secret Friends": ["Ox"],
+    "Six Harms": ["Ram"],
+    "Oppositions": ["Horse"],
+    "Punishments": ["Cat"],
+    "self-punishment sign": ["no"]
   },
 
   "Ox": {
     "best": ["Snake", "Rooster"],
     "good": ["Rat", "Pig"],
-    "challenging": ["Goat"]
+    "challenging": ["Goat"],
+
+    "Trine": ["Snake", "Rooster"],
+    "Trine element": ["Metal"],
+    "Secret Friends": ["Rat"],
+    "Six Harms": ["Horse"],
+    "Oppositions": ["Ram"],
+    "Punishments": ["Ram", "Dog"],
+    "self-punishment sign": ["No"]
   },
 
   "Tiger": {
     "best": ["Horse", "Dog"],
     "good": ["Pig", "Dragon"],
-    "challenging": ["Monkey"]
+    "challenging": ["Monkey"],
+
+    "Trine": ["Horse", "Dog"],
+    "Trine element": ["Fire"],
+    "Secret Friends": ["Pig"],
+    "Six Harms": ["Snake"],
+    "Oppositions": ["Monkey"],
+    "Punishments": ["Snake", "Monkey"],
+    "self-punishment sign": ["No"]
   },
 
-  "Rabbit": {
+  "Cat": {
     "best": ["Goat", "Pig"],
     "good": ["Dog", "Monkey"],
-    "challenging": ["Rooster"]
+    "challenging": ["Rooster"],
+
+    "Trine": ["Ram", "Pig"],
+    "Trine element": ["Wood"],
+    "Secret Friends": ["Dog"],
+    "Six Harms": ["Dragon"],
+    "Oppositions": ["Rooster"],
+    "Punishments": ["Rat"],
+    "self-punishment sign": ["No"]
   },
 
   "Dragon": {
     "best": ["Rat", "Monkey"],
     "good": ["Tiger", "Snake"],
-    "challenging": ["Dog"]
+    "challenging": ["Dog"],
+
+    "Trine": ["Rat", "Monkey"],
+    "Trine element": ["Water"],
+    "Secret Friends": ["Rooster"],
+    "Six Harms": ["Cat"],
+    "Oppositions": ["Dog"],
+    "Punishments": [""],
+    "self-punishment sign": ["Yes"]
   },
 
   "Snake": {
     "best": ["Ox", "Rooster"],
     "good": ["Dragon", "Monkey"],
-    "challenging": ["Pig"]
+    "challenging": ["Pig"],
+
+    "Trine": ["Ox", "Rooster"],
+    "Trine element": ["Metal"],
+    "Secret Friends": ["Monkey"],
+    "Six Harms": ["Tiger"],
+    "Oppositions": ["Pig"],
+    "Punishments": ["Tiger", "Monkey"],
+    "self-punishment sign": ["No"]
   },
 
   "Horse": {
     "best": ["Tiger", "Goat"],
-    "good": ["Dog", "Rabbit"],
-    "challenging": ["Rat"]
+    "good": ["Dog", "Cat"],
+    "challenging": ["Rat"],
+
+    "Trine": ["Tiger", "Dog"],
+    "Trine element": ["Fire"],
+    "Secret Friends": ["Ram"],
+    "Six Harms": ["Ox"],
+    "Oppositions": ["Rat"],
+    "Punishments": [""],
+    "self-punishment sign": ["Yes"]
   },
 
-  "Goat": {
-    "best": ["Rabbit", "Horse"],
+  "Ram": {
+    "best": ["Cat", "Horse"],
     "good": ["Pig", "Monkey"],
-    "challenging": ["Ox"]
+    "challenging": ["Ox"],
+
+    "Trine": ["Cat", "Pig"],
+    "Trine element": ["Wood"],
+    "Secret Friends": ["Horse"],
+    "Six Harms": ["Rat"],
+    "Oppositions": ["Ox"],
+    "Punishments": ["Ox", "Dog"],
+    "self-punishment sign": ["No"]
   },
 
   "Monkey": {
     "best": ["Rat", "Dragon"],
-    "good": ["Snake", "Rabbit"],
-    "challenging": ["Tiger"]
+    "good": ["Snake", "Cat"],
+    "challenging": ["Tiger"],
+
+    "Trine": ["Rat", "Dragon"],
+    "Trine element": ["Water"],
+    "Secret Friends": ["Snake"],
+    "Six Harms": ["Pig"],
+    "Oppositions": ["Tiger"],
+    "Punishments": ["Tiger", "Snake"],
+    "self-punishment sign": ["No"]
   },
 
   "Rooster": {
     "best": ["Ox", "Snake"],
     "good": ["Dragon", "Dog"],
-    "challenging": ["Rabbit"]
+    "challenging": ["Rabbit"],
+
+    "Trine": ["Snake", "Ox"],
+    "Trine element": ["Metal"],
+    "Secret Friends": ["Dragon"],
+    "Six Harms": ["Dog"],
+    "Oppositions": ["Cat"],
+    "Punishments": [""],
+    "self-punishment sign": ["Yes"]
   },
 
   "Dog": {
     "best": ["Tiger", "Rabbit"],
     "good": ["Horse", "Rooster"],
-    "challenging": ["Dragon"]
+    "challenging": ["Dragon"],
+
+    "Trine": ["Tiger", "Horse"],
+    "Trine element": ["Fire"],
+    "Secret Friends": ["Cat"],
+    "Six Harms": ["Rooster"],
+    "Oppositions": ["Dragon"],
+    "Punishments": ["Ram", "Ox"],
+    "self-punishment sign": ["Yes"]
   },
 
   "Pig": {
     "best": ["Rabbit", "Goat"],
     "good": ["Rat", "Ox"],
-    "challenging": ["Snake"]
+    "challenging": ["Snake"],
+
+    "Trine": ["Cat", "Ram"],
+    "Trine element": ["Wood"],
+    "Secret Friends": ["Tiger"],
+    "Six Harms": ["Monkey"],
+    "Oppositions": ["Snake"],
+    "Punishments": [""],
+    "self-punishment sign": ["No"]
   }
 }
