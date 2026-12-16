@@ -1,0 +1,45 @@
+name: Windows build and verification
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt pyinstaller
+      - name: Regression tests
+        run: python -m unittest discover -s tests -v
+      - name: Build executable
+        run: python -m PyInstaller --noconfirm --clean --onefile --windowed --name Chinese_Astrology_Calculator --collect-all astronomy --collect-all lunar_python --collect-all tzdata --collect-all reportlab app.py
+      - name: Source application smoke test
+        run: python app.py --self-test
+      - name: Packaged application smoke test
+        shell: pwsh
+        run: |
+          $p = Start-Process -FilePath ".\dist\Chinese_Astrology_Calculator.exe" -ArgumentList "--self-test" -Wait -PassThru
+          if ($p.ExitCode -ne 0) { throw "Packaged self-test failed: $($p.ExitCode)" }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Chinese_Astrology_Calculator-Windows-x64
+          path: dist/Chinese_Astrology_Calculator.exe
+      - name: Publish verified build
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $tag = "v1.0.0-" + $env:GITHUB_SHA.Substring(0,8)
+          gh release view $tag 2>$null
+          if ($LASTEXITCODE -ne 0) {
+            gh release create $tag dist/Chinese_Astrology_Calculator.exe --target $env:GITHUB_SHA --title "Chinese Astrology Calculator 1.0.0" --notes "Windows x64 offline BaZi workbench. Includes natal, luck, annual, compatibility, electional search, calendar and exports. Calendar conventions and interpretive weights are configurable. Regression-tested; unsigned executable." --latest
+          } else {
+            gh release upload $tag dist/Chinese_Astrology_Calculator.exe --clobber
+          }
+          if ($LASTEXITCODE -ne 0) { throw "Release publication failed" }
