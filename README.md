@@ -4,7 +4,9 @@ An offline Four Pillars (BaZi / 八字) workbench for Windows. It separates cale
 
 ## Downloads
 
-Windows x64 executable builds are published by GitHub Actions after regression tests and a packaged smoke test. See [Releases](../../releases). The executable is unsigned; Windows SmartScreen may warn.
+Windows x64 executable builds are published by GitHub Actions after regression tests and a packaged smoke test. **[Download Windows x64 EXE](https://github.com/f-ritz/numerology-astrology-calculator/releases/latest/download/Chinese_Astrology_Calculator.exe)** · [All releases](https://github.com/f-ritz/numerology-astrology-calculator/releases).
+
+The executable is unsigned; Windows SmartScreen may warn.
 
 ## Capabilities
 
